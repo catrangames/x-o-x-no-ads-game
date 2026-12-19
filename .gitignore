@@ -1,0 +1,9 @@
+# Godot 4+ specific ignores
+.godot/
+
+# Release signing keys & export artifacts
+*.keystore
+*.jks
+*.aab
+*.apk
+export_presets.cfg

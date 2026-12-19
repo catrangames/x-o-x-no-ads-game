@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>X O X — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #070A14;
+      --card: #111624;
+      --border: #24304A;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --cyan: #38BDF8;
+      --rose: #FB7185;
+      --gold: #FBBF24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at 20% 10%, rgba(56,189,248,0.12), transparent 40%),
+                  radial-gradient(circle at 80% 85%, rgba(251,113,133,0.12), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      padding: 28px 16px 64px;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+    }
+    .brand .x { color: var(--cyan); }
+    .brand .o { color: var(--rose); }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+    }
+    .lang-btn {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .lang-btn.active {
+      color: var(--text);
+      border-color: var(--cyan);
+      background: rgba(56, 189, 248, 0.14);
+    }
+    .card {
+      background: rgba(17, 22, 36, 0.88);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 18px;
+      color: var(--cyan);
+    }
+    p, li {
+      color: #CBD5E1;
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(251, 191, 36, 0.12);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #FEF3C7;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .hidden { display: none; }
+    a { color: var(--cyan); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><span class="x">X</span> <span class="o">O</span> <span class="x">X</span></div>
+      <div class="lang-switch">
+        <button id="btn-tr" class="lang-btn active" onclick="setLang('tr')">Türkçe</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <div id="content-tr">
+        <span class="badge">Reklamsız • Hesap Gerektirmez • Sıfır Takip</span>
+        <h1>Gizlilik Politikası</h1>
+        <div class="meta">Son Güncelleme: 17 Aralık 2026 &nbsp;|&nbsp; Uygulama: X O X</div>
+
+        <p><strong>X O X</strong>, tamamen reklamsız ve gizlilik odaklı bir masa/strateji oyunudur. Kişisel verilerinizi toplamaz, satmaz, üçüncü taraf reklam ağlarıyla paylaşmaz ve kullanıcı hesabı oluşturmanızı istemez.</p>
+
+        <h2>1. Toplanan Veriler</h2>
+        <p>Uygulama hiçbir kişisel kimlik bilgisi (ad, e-posta, telefon numarası, konum, rehber veya cihaz reklam kimliği) <strong>toplamaz</strong>.</p>
+        <ul>
+          <li><strong>Yerel Ayarlar:</strong> Dil tercihi, renk teması, ses/müzik ayarları ve isteğe bağlı destekçi rozeti durumu yalnızca kendi cihazınızda yerel olarak saklanır.</li>
+          <li><strong>Reklam ve Analitik:</strong> Uygulamada hiçbir reklam SDK'sı veya analitik takip aracı bulunmaz.</li>
+        </ul>
+
+        <h2>2. Online Çok Oyunculu (Oda Kodu)</h2>
+        <p>Online modda arkadaşlarınızla eşleşmek için geçici ve anonim 5 haneli oda kodları kullanılır. Oyun sırasında yalnızca anonim hamle verileri (hücre numarası, X/O işareti, rövanş ve hızlı tepki) şifreli HTTPS/WebSocket (TLS) bağlantısı üzerinden anlık olarak iletilir ve kalıcı olarak saklanmaz.</p>
+
+        <h2>3. İsteğe Bağlı Destek (Google Play Faturalandırma)</h2>
+        <p>Oyunun tüm özellikleri ücretsizdir. Sağ üst köşedeki "Kahve" menüsünden geliştiriciye gönüllü olarak tek seferlik veya aylık destek olmak isterseniz, tüm ödeme işlemleri tamamen <strong>Google Play Faturalandırma (Google Play Billing)</strong> altyapısı tarafından güvenli şekilde yürütülür. Kart veya finansal bilgileriniz geliştirici tarafından görülmez ve saklanmaz.</p>
+
+        <h2>4. Çocukların Gizliliği</h2>
+        <p>Uygulama hiçbir kişisel veri toplamadığı ve reklam içermediği için her yaş grubuna uygundur ve çocuklardan bilerek veri toplamaz.</p>
+
+        <h2>5. İletişim</h2>
+        <p>Gizlilik politikası hakkında sorularınız için bizimle iletişime geçebilirsiniz:<br />
+        <strong>Geliştirici:</strong> Catran Games<br />
+        <strong>E-posta:</strong> <a href="mailto:catrangames@gmail.com">catrangames@gmail.com</a></p>
+      </div>
+
+      <div id="content-en" class="hidden">
+        <span class="badge">Zero Ads • No Account Required • Zero Tracking</span>
+        <h1>Privacy Policy</h1>
+        <div class="meta">Last Updated: December 17, 2026 &nbsp;|&nbsp; App: X O X</div>
+
+        <p><strong>X O X</strong> is a privacy-first, ad-free Tic-Tac-Toe game. We do not collect, sell, or share personal data with third-party advertisers, and we do not require you to create an account.</p>
+
+        <h2>1. Data We Collect</h2>
+        <p>The app does <strong>not</strong> collect personally identifiable information (such as your name, email address, phone number, location, contacts, or advertising ID).</p>
+        <ul>
+          <li><strong>Local Preferences:</strong> Language choice, color theme, audio/music preferences, and optional supporter badge status are stored locally on your device only.</li>
+          <li><strong>Ads &amp; Analytics:</strong> The app contains zero advertising SDKs and zero third-party analytics trackers.</li>
+        </ul>
+
+        <h2>2. Online Multiplayer (Room Codes)</h2>
+        <p>Online play uses temporary, anonymous 5-character room codes so you can play with a friend. Only anonymous gameplay events (cell index, X/O mark, rematch state, and quick reactions) are transmitted over encrypted HTTPS/WebSocket (TLS) connections and are not permanently stored.</p>
+
+        <h2>3. Optional Support (Google Play Billing)</h2>
+        <p>All gameplay features are 100% free. If you voluntarily choose to support the developer via a one-time coffee tip or optional monthly support through the corner Coffee button, payment processing is handled exclusively by <strong>Google Play Billing</strong>. The developer never sees or stores your payment card details.</p>
+
+        <h2>4. Children's Privacy</h2>
+        <p>Because X O X collects no personal data and displays no ads, it is safe for all ages and does not knowingly collect personal information from children.</p>
+
+        <h2>5. Contact</h2>
+        <p>If you have any questions about this Privacy Policy, please contact:<br />
+        <strong>Developer:</strong> Catran Games<br />
+        <strong>Email:</strong> <a href="mailto:catrangames@gmail.com">catrangames@gmail.com</a></p>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-tr').classList.toggle('hidden', lang !== 'tr');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang;
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('tr')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
