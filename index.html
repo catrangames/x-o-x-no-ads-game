@@ -112,14 +112,14 @@
   <div class="wrap">
     <header>
       <div class="brand"><span class="x">X</span> <span class="o">O</span> <span class="x">X</span></div>
-      <div class="lang-switch">
-        <button id="btn-tr" class="lang-btn active" onclick="setLang('tr')">Türkçe</button>
-        <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+      <div class="lang-switch" role="group" aria-label="Privacy policy language">
+        <button id="btn-tr" class="lang-btn" type="button" onclick="setLang('tr')" aria-label="Türkçe">TR</button>
+        <button id="btn-en" class="lang-btn active" type="button" onclick="setLang('en')" aria-label="English">EN</button>
       </div>
     </header>
 
     <main class="card">
-      <div id="content-tr">
+      <div id="content-tr" class="hidden">
         <span class="badge">Reklamsız • Hesap Gerektirmez • Sıfır Takip</span>
         <h1>Gizlilik Politikası</h1>
         <div class="meta">Son Güncelleme: 17 Aralık 2026 &nbsp;|&nbsp; Uygulama: X O X</div>
@@ -148,7 +148,7 @@
         <strong>E-posta:</strong> <a href="mailto:catrangames@gmail.com">catrangames@gmail.com</a></p>
       </div>
 
-      <div id="content-en" class="hidden">
+      <div id="content-en">
         <span class="badge">Zero Ads • No Account Required • Zero Tracking</span>
         <h1>Privacy Policy</h1>
         <div class="meta">Last Updated: December 17, 2026 &nbsp;|&nbsp; App: X O X</div>
@@ -187,9 +187,7 @@
       document.getElementById('btn-en').classList.toggle('active', lang === 'en');
       document.documentElement.lang = lang;
     }
-    if (navigator.language && !navigator.language.toLowerCase().startsWith('tr')) {
-      setLang('en');
-    }
+    setLang('en');
   </script>
 </body>
 </html>
